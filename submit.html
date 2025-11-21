@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Forms</title>
+    </head>
+    <body>
+        <form action="submit.txt" method="post">
+            <label for="name">Name:</label>
+            <input type="text" id="name" name="username" placeholder="Enter your name">
+            <br>
+            <label for="password">password:</label>
+            <input type="text" id="password" name="pw" placeholder="Enter password">
+            <br>
+            <label for="Email">Email:</label>
+            <input type="text" id="Email" name="email" placeholder="Enter email">
+            <br>
+            <label>Gender:</label>
+            <input type="radio" name="gender" value="male" >Male
+            <input type="radio" name="gender" value="female" checked >Female<br>
+             <label>Hobby:</label>
+             <input type="checkbox" name="hobby" value="reading" unchecked>reading
+             <input type="checkbox" name="hobby" value="sports">Sports<br>
+            <label for="message">Message:</label>
+            <textarea id="message" name="message" rows="4" cols="30" placeholder="Write something"></textarea>
+            <br>
+            <label for="Country">Country</label>
+            <select id="Country" name="country">
+                <option value="India">India</option>
+                <option value="USA">USA</option>
+                <option value="uk">UK</option>
+            </select>
+            <br>
+            <label for="City">City</label>
+            <select id="City">
+                <option value="Madanapalli">Madanapalli</option>
+                <option value="Bengaluru">Bengaluru</option>
+                <option value="Pune">Pune</option>
+            </select>
+            <br>
+            <input type="submit" value="submit">
+            <br>
+            <input type="reset" value="reset">
+            <br>
+            <label>PhoneNumber</label>
+            <input type="tel" id="phoneNo" pattern="[0-9]{10}" placeholder="Enter  your phone number">
+            
+           
+        </form>
+    </body>
+</html>
